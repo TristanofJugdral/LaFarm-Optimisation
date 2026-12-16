@@ -312,7 +312,7 @@ demand_constraints = model.addConstrs(
 )
 
 
-# OPTIMIZE MODEL
+# OPTIMISE MODEL
 # INTERACTIVE CALENDAR AND DEMAND SENSITIVITY (NO CSV)
 # ============================================================
 # Settings (edit these and rerun to regenerate the offline dashboard)
